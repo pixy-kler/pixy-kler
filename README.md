@@ -19,11 +19,11 @@ work as I grow.
 
 | Category | Tools |
 | :--- | :--- |
-| **Languages** | Python, SQL |
-| **Data** | Pandas, NumPy, sqlite3, `requests` |
+| **Languages** | Python, SQL, Google Apps Script (JavaScript) |
+| **Data** | Pandas, NumPy, sqlite3, `requests`, REST API, JSON |
 | **Visualization** | Matplotlib, Seaborn, Plotly |
 | **ML** | scikit-learn, LightGBM, CatBoost, XGBoost |
-| **Engineering** | OOP, PyTest, `Pipeline`, `category_encoders` |
+| **Engineering** | OOP, PyTest, `Pipeline`, `category_encoders`, Google Sheets API, ETL, batch processing |
 | **Methodology** | Cross-validation, feature engineering, SHAP, Optuna, A/B testing |
 
 > The stack keeps growing — follow along 📈

@@ -23,7 +23,8 @@ work as I grow.
 | **Data** | Pandas, NumPy, sqlite3, `requests`, REST API, JSON |
 | **Visualization** | Matplotlib, Seaborn, Plotly |
 | **ML** | scikit-learn, LightGBM, CatBoost, XGBoost |
-| **Engineering** | OOP, PyTest, `Pipeline`, `category_encoders`, Google Sheets API, ETL, batch processing |
+| **Engineering** | OOP, PyTest, `Pipeline`, `category_encoders`, Google Sheets API, ETL, batch processing|
+| **Web** | Next.js, React, PostgreSQL, REST API, `pg` |
 | **Methodology** | Cross-validation, feature engineering, SHAP, Optuna, A/B testing |
 
 > The stack keeps growing — follow along 📈
@@ -44,6 +45,7 @@ Projects focused on API ingestion, parsing, and pipeline reliability:
 |---|---|---|---|
 | [Sber Events Parser](https://github.com/pixy-kler/sber-events-parser) | 🧪 Pet | Automated parser for Sber's IT events (hackathons/meetups). Next.js `__NEXT_DATA__` extraction, relevance scoring, HTML email digest with deduplication | Python, requests, smtplib, python-dotenv |
 | [Shopping List + Magnit Price Parser](https://github.com/pixy-kler/shopping-list-gas) | 🧪 Pet | Automated price-collection pipeline: REST API ingestion → JSON parsing → rate-limit & timeout handling (checkpointing) → structured load into Google Sheets → dynamic total aggregation | Google Apps Script (JS), REST API, Google Sheets, PropertiesService |
+| **Street Musicians Slot Calendar** | 🧪 Pet | Group scheduling for street musicians: 30-min slots, booking without registration, unique slot constraint, cancel-only-by-name, per-name colors. [Demo](https://street-musicians-slots-street-musicians-slots.onreza.app/) · [Repo](https://github.com/pixy-kler/street-musicians-slots) | Next.js, PostgreSQL, React, `react-calendar-next`, REST API |
 
 #### 🏅 Kaggle & Competitions
 *In progress — coming soon.*

@@ -37,10 +37,13 @@ work as I grow.
 #### 🏆 Commercial
 *In progress — case studies will appear here.*
 
-#### 🧪 Pet Projects
-Project | Type | What it's about | Stack
----|---|---|---
-**[Sber Events Parser](https://github.com/pixy-kler/sber-events-parser)** | 🧪 Pet | Automated parser for Sber's IT events (hackathons/meetups). Next.js `__NEXT_DATA__` extraction, relevance scoring, HTML email digest with deduplication | Python, `requests`, `smtplib`, `python-dotenv`
+🧪 Pet Projects
+Projects focused on API ingestion, parsing, and pipeline reliability:
+
+| Project | Type | What it's about | Stack |
+|---|---|---|---|
+| [Sber Events Parser](https://github.com/pixy-kler/sber-events-parser) | 🧪 Pet | Automated parser for Sber's IT events (hackathons/meetups). Next.js `__NEXT_DATA__` extraction, relevance scoring, HTML email digest with deduplication | Python, requests, smtplib, python-dotenv |
+| [Shopping List + Magnit Price Parser](https://github.com/pixy-kler/shopping-list-gas) | 🧪 Pet | Automated price-collection pipeline: REST API ingestion → JSON parsing → rate-limit & timeout handling (checkpointing) → structured load into Google Sheets → dynamic total aggregation | Google Apps Script (JS), REST API, Google Sheets, PropertiesService |
 
 #### 🏅 Kaggle & Competitions
 *In progress — coming soon.*
